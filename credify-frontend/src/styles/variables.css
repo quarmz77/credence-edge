@@ -1,0 +1,55 @@
+:root {
+  /* Colors */
+  --blue-900: #0a1628;
+  --blue-800: #0d2040;
+  --blue-700: #0f3460;
+  --blue-600: #1565c0;
+  --blue-500: #1976d2;
+  --blue-400: #42a5f5;
+  --blue-300: #90caf9;
+  --blue-100: #dbeafe;
+
+  --green-700: #0a5c3e;
+  --green-600: #0d7a52;
+  --green-500: #10a070;
+  --green-400: #1dbf86;
+  --green-300: #4dd9a8;
+  --green-200: #a7f3d8;
+  --green-100: #d1fae5;
+
+  --white: #ffffff;
+  --gray-50: #f0f7ff;
+  --gray-100: #e1ecf8;
+  --gray-200: #c3d8f0;
+  --gray-400: #7a9ec0;
+  --gray-600: #3d6080;
+  --text: #0d1f35;
+  --text-soft: #4a6080;
+
+  /* Gradients */
+  --grad-main: linear-gradient(135deg, #0f3460 0%, #0d7a52 100%);
+  --grad-hero: linear-gradient(135deg, #0a1628 0%, #0a3d2a 50%, #0d2040 100%);
+  --grad-btn: linear-gradient(135deg, #1565c0 0%, #10a070 100%);
+  --grad-btn-hover: linear-gradient(135deg, #1976d2 0%, #1dbf86 100%);
+  --grad-card: linear-gradient(135deg, rgba(15,52,96,0.07) 0%, rgba(13,122,82,0.07) 100%);
+
+  /* Typography */
+  --font-display: 'Clash Display', 'Syne', sans-serif;
+  --font-body: 'Plus Jakarta Sans', sans-serif;
+
+  /* Spacing */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 20px;
+
+  /* Shadows */
+  --shadow-sm: 0 2px 8px rgba(15,52,96,0.06);
+  --shadow-md: 0 4px 16px rgba(15,52,96,0.10);
+  --shadow-lg: 0 8px 32px rgba(15,52,96,0.14);
+  --shadow-btn: 0 8px 24px rgba(21,101,192,0.28);
+
+  /* Sidebar */
+  --sidebar-width: 220px;
+  --navbar-height: 64px;
+}
